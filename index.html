@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Estrategia Poker - Bot Flop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Simulador de Estrategia Poker</h1>
+        <p>Selecciona el flop y tu mano para calcular la acción del bot.</p>
+
+        <div class="board">
+            <h2>Flop (3 cartas)</h2>
+            <div class="cards-selector" id="flop-cards">
+                <!-- Generado por JavaScript -->
+            </div>
+        </div>
+
+        <div class="hand">
+            <h2>Mano del Bot (2 cartas)</h2>
+            <div class="cards-selector" id="hand-cards">
+                <!-- Generado por JavaScript -->
+            </div>
+        </div>
+
+        <button id="calculate-btn">Calcular Acción</button>
+
+        <div class="result">
+            <h2>Resultado:</h2>
+            <p id="action-result">-</p>
+            <p id="reason-result">-</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
